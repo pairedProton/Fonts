@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Myrahe';
+    src: url(./fonts/myrahe-demo.regular.ttf);
+}
+
+@font-face {
+    font-family: 'laren';
+    src: url(./fonts/laren-modern-demo.regular.otf);
+}
+
+@font-face {
+    font-family: 'aquire';
+    src: url(./fonts/aquire.otf);
+}
+
+@font-face {
+    font-family: 'aquire2';
+    src: url(./fonts/aquire2.otf);
+}
+
+@font-face {
+    font-family: 'aquire3';
+    src: url(./fonts/aquire3.otf);
+}
